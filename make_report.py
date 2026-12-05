@@ -1,4 +1,4 @@
-"""results/, figures/ 를 읽어 report.pdf 생성. main.py 실행 후 실행."""
+"""results/, figures/ 를 읽어 report4.pdf 생성. main.py 실행 후 실행."""
 import math
 from pathlib import Path
 
@@ -372,6 +372,6 @@ bl([("<b>구현</b>: 3종 모두 직접 구현, 실측 오차가 이론식(FPR �
       "HLL 파라미터 실험은 seed별로 같은 해시값을 p가 다른 HLL에 공유 (각 HLL 계산 자체는 독립 실행과 동일)"])])
 keep()
 
-SimpleDocTemplate(str(ROOT / "report.pdf"), pagesize=A4, leftMargin=1.8 * cm, rightMargin=1.8 * cm,
+SimpleDocTemplate(str(ROOT / "report4.pdf"), pagesize=A4, leftMargin=1.8 * cm, rightMargin=1.8 * cm,
                   topMargin=1.6 * cm, bottomMargin=1.6 * cm, title="과제4 스트리밍 알고리즘 비교").build(story)
-print("report.pdf written")
+print("report4.pdf written")

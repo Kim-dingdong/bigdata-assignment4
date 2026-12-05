@@ -5,7 +5,7 @@
 ```bash
 pip install -r requirements.txt   # Python 3.12
 python main.py                    # 데이터 자동 다운로드 + 실험 → figures/, results/ (약 4분)
-python make_report.py             # report.pdf 생성 (Windows 맑은 고딕 폰트 사용)
+python make_report.py             # report4.pdf 생성 (Windows 맑은 고딕 폰트 사용)
 ```
 
 - 데이터: MovieLens 1M `ratings.dat` (1,000,209건), 없으면 `main.py`가 `data/`에 자동 다운로드
