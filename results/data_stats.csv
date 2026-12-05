@@ -1,0 +1,12 @@
+,value
+records,1000209.0
+users,6040.0
+movies,3706.0
+user_movie_pairs,1000209.0
+user_days,22814.0
+top1_movie_count,3428.0
+median_movie_count,124.0
+movies_le_10,473.0
+file_mb,23.45479106903076
+bloom_false_negatives,0.0
+total_runtime_sec,256.2161987000145

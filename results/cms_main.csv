@@ -1,0 +1,9 @@
+,value
+mean_abs_err,1885.1133297355639
+max_abs_err,5024.0
+mean_rel_err,132.36051720777587
+head_rel_err,1.0644027217229617
+tail_rel_err,258.5135872874085
+top10_recall,0.3
+within_eps_bound,1.0
+underestimates,0.0
