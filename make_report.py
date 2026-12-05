@@ -124,7 +124,7 @@ fixed = cms[cms.counters == 2048].sort_values("d")
 # ── 표지 ──
 cur += [Paragraph("[과제4] 스트리밍 알고리즘 3종 구현 및<br/>정확도·메모리·시간 트레이드오프 분석", TITLE),
         Paragraph("빅데이터분석 01분반 · 2026년 2학기", CENTER),
-        Paragraph(f"소스코드: {GITHUB}", CENTER), Spacer(1, 8)]
+        Paragraph(f"소스코드: <link href='{GITHUB}' color='blue'><u>{GITHUB}</u></link>", CENTER), Spacer(1, 8)]
 bl([("<b>구현 알고리즘 (3종, 라이브러리 없이 직접 구현)</b>",
      ["Bloom Filter: (사용자, 영화) 평가 여부 판정", "Count-Min Sketch: 영화별 평점 수(빈도) 추정",
       "HyperLogLog: 고유 사용자-일(일별 활성 사용자 누적) 개수 추정"]),
